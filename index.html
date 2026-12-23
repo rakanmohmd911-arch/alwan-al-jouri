@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ألوان الجوري</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #111613;
+      --hero-top: #7a4457;
+      --hero-mid: #472934;
+      --card-bg: #181f1b;
+      --card-border: #28332c;
+      --pink: #f388ad;
+      --pink-text: #181316;
+      --text: #eef3ee;
+      --muted: #b6c2ba;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Tajawal', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+    .page {
+      max-width: 520px;
+      margin: 0 auto;
+      padding-bottom: 48px;
+    }
+    .hero {
+      background: linear-gradient(180deg, var(--hero-top) 0%, var(--hero-mid) 68%, var(--bg) 100%);
+      padding: 54px 22px 42px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-family: 'Aref Ruqaa', serif;
+      font-size: 3rem;
+      line-height: 1.25;
+      color: #f49bb8;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      color: #e8dce2;
+      font-size: 1rem;
+      margin-bottom: 22px;
+    }
+    .hero-btn {
+      display: inline-block;
+      background: var(--pink);
+      color: var(--pink-text);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 12px 28px;
+      border-radius: 999px;
+    }
+    .section {
+      padding: 14px 18px 0;
+    }
+    .section h2 {
+      font-size: 1.85rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .section .lead {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 18px;
+      line-height: 1.6;
+    }
+    .packages {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .pkg {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      background: var(--card-bg);
+      border: 1.5px solid var(--card-border);
+      border-radius: 20px;
+      padding: 14px 16px;
+      cursor: pointer;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .pkg.active {
+      border-color: var(--pink);
+      background: #221c20;
+    }
+    .pkg-info h3 {
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .pkg-info p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .pkg-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-shrink: 0;
+    }
+    .pkg-art {
+      width: 78px;
+      height: 78px;
+      border-radius: 14px;
+      background: #261d22;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+    }
+    .radio-dot {
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      border: 2px solid #7f8c84;
+      display: grid;
+      place-items: center;
+    }
+    .pkg.active .radio-dot {
+      border-color: var(--pink);
+    }
+    .pkg.active .radio-dot::after {
+      content: "";
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: var(--pink);
+    }
+    .note-box {
+      margin-top: 20px;
+    }
+    textarea {
+      width: 100%;
+      min-height: 128px;
+      background: var(--card-bg);
+      color: var(--text);
+      border: 1.5px solid var(--card-border);
+      border-radius: 16px;
+      padding: 14px;
+      font-family: 'Tajawal', sans-serif;
+      font-size: 1rem;
+      resize: vertical;
+      outline: none;
+    }
+    textarea:focus {
+      border-color: var(--pink);
+    }
+    .order-btn {
+      display: block;
+      width: 100%;
+      margin-top: 16px;
+      background: var(--pink);
+      color: var(--pink-text);
+      border: none;
+      border-radius: 999px;
+      padding: 14px 20px;
+      font-family: 'Tajawal', sans-serif;
+      font-size: 1.05rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    footer {
+      margin-top: 28px;
+      padding: 0 18px;
+      text-align: center;
+      color: var(--muted);
+      line-height: 1.9;
+    }
+    footer a.phone {
+      color: #82b4ff;
+      text-decoration: underline;
+    }
+    .ask-btn {
+      display: inline-block;
+      margin-top: 14px;
+      background: var(--pink);
+      color: var(--pink-text);
+      text-decoration: none;
+      font-weight: 700;
+      padding: 11px 28px;
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <h1>ألوان الجوري</h1>
+      <p>ورد طازج وهدايا مميزة في حي الرمال بالرياض</p>
+      <a class="hero-btn" href="#packages">اختر باقتك</a>
+    </header>
+
+    <main class="section" id="packages">
+      <h2>الباقات</h2>
+      <p class="lead">اختر الشكل اللي يعجبك، ونأكد لك السعر والتفاصيل بالواتساب.</p>
+
+      <div class="packages" id="packageList">
+        <label class="pkg active" data-pkg="باقة الجوري الأحمر">
+          <div class="pkg-info">
+            <h3>باقة الجوري الأحمر</h3>
+            <p>ورد أحمر بتغليف أنيق</p>
+          </div>
+          <div class="pkg-right">
+            <div class="pkg-art">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <path d="M18 28L32 58L46 28H18Z" fill="#d9a46c"/>
+                <circle cx="24" cy="22" r="9" fill="#c92a42"/>
+                <circle cx="40" cy="22" r="9" fill="#e0314b"/>
+                <circle cx="32" cy="15" r="10" fill="#f03e5a"/>
+                <path d="M25 38H39L37 44H27L25 38Z" fill="#f388ad"/>
+              </svg>
+            </div>
+            <span class="radio-dot"></span>
+          </div>
+        </label>
+
+        <label class="pkg" data-pkg="باقة التخرج">
+          <div class="pkg-info">
+            <h3>باقة التخرج</h3>
+            <p>ورد مع بطاقة تهنئة</p>
+          </div>
+          <div class="pkg-right">
+            <div class="pkg-art">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <path d="M19 30L32 58L45 30H19Z" fill="#e8b4c8"/>
+                <circle cx="24" cy="22" r="8" fill="#f08aae"/>
+                <circle cx="40" cy="22" r="8" fill="#f5a3be"/>
+                <circle cx="32" cy="15" r="9" fill="#d6658d"/>
+                <rect x="26" y="38" width="12" height="7" rx="1.5" fill="#fff3e6"/>
+              </svg>
+            </div>
+            <span class="radio-dot"></span>
+          </div>
+        </label>
+
+        <label class="pkg" data-pkg="بوكس المولود">
+          <div class="pkg-info">
+            <h3>بوكس المولود</h3>
+            <p>ورد وبالون وهدية صغيرة</p>
+          </div>
+          <div class="pkg-right">
+            <div class="pkg-art">
+              <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                <ellipse cx="32" cy="16" rx="9" ry="11" fill="#f388ad"/>
+                <path d="M32 27V36" stroke="#c7d1cb" stroke-width="1.8"/>
+                <rect x="16" y="36" width="32" height="20" rx="4" fill="#f4e6d2"/>
+                <rect x="30" y="36" width="4" height="20" fill="#e06d95"/>
+              </svg>
+            </div>
+            <span class="radio-dot"></span>
+          </div>
+        </label>
+      </div>
+
+      <div class="note-box">
+        <textarea id="cardNote" placeholder="اكتب عبارة البطاقة"></textarea>
+        <button class="order-btn" id="orderBtn" type="button">اطلب عبر واتساب</button>
+      </div>
+    </main>
+
+    <footer>
+      <div>الرياض، حي الرمال، شارع علي البجادي</div>
+      <div>للتواصل: <a class="phone" href="tel:0544638659">0544638659</a></div>
+      <a class="ask-btn" href="https://wa.me/966544638659?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D8%A3%D9%84%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D8%AC%D9%88%D8%B1%D9%8A" target="_blank" rel="noopener">استفسار واتساب</a>
+    </footer>
+  </div>
+
+  <script>
+    const cards = document.querySelectorAll('.pkg');
+    let selectedPackage = 'باقة الجوري الأحمر';
+
+    cards.forEach((card) => {
+      card.addEventListener('click', () => {
+        cards.forEach((c) => c.classList.remove('active'));
+        card.classList.add('active');
+        selectedPackage = card.dataset.pkg;
+      });
+    });
+
+    document.getElementById('orderBtn').addEventListener('click', () => {
+      const note = document.getElementById('cardNote').value.trim();
+      const text = `مرحباً، أرغب بطلب: ${selectedPackage}${note ? `\nعبارة البطاقة: ${note}` : ''}`;
+      window.open(`https://wa.me/966544638659?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+    });
+  </script>
+</body>
+</html>
